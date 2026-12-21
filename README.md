@@ -76,16 +76,32 @@ I'm constantly learning, experimenting, and working towards becoming a better so
 </p>
 
 
+
 <h2 align="center">⌘ Commit Activity</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph-dark.svg">
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph.svg">
-
-    <img src="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph"/>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Amruthkrishna/Amruthkrishna/output/pacman-contribution-graph-dark.svg"
+      alt="Pac-Man Contribution Graph"
+      width="100%"
+    />
   </picture>
 </p>
+
+
+
+<h2 align="center">⌘ Philosophy</h2>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
+</p>
+
